@@ -1,0 +1,126 @@
+Meu Finny's
+
+PRD – Aplicativo de Finanças Pessoais Conversacional
+
+1. Contexto
+O aplicativo busca simplificar a organização financeira pessoal por meio de conversas naturais com o usuário. 
+A proposta é substituir formulários e planilhas complexas por uma experiência interativa, prática e personalizada.
+
+2. Problema
+A maioria dos aplicativos de finanças exige muita entrada manual e oferece pouca personalização. 
+Isso gera frustração e abandono do uso. O objetivo é resolver esse problema com uma experiência conversacional, 
+que registre gastos de forma intuitiva e ofereça recomendações automáticas de economia.
+
+3. Público-Alvo
+- Pessoas que querem começar a organizar suas finanças sem complicação.
+- Usuários iniciantes em controle financeiro.
+- Pessoas que preferem interações simples e diretas em vez de interfaces complexas.
+
+4. Funcionalidades-Chave (MVP)
+- Registro de gastos via chat em linguagem natural.
+- Classificação automática de transações.
+- Definição e acompanhamento de metas financeiras.
+- Recebimento de dicas de economia personalizadas.
+- Relatórios simples e visuais.
+
+5. Principais Telas
+- Onboarding / Boas-vindas
+- Chat Financeiro
+- Metas
+- Relatórios
+- Dicas
+
+6. Recursos Necessários
+- Processamento de Linguagem Natural (NLP)
+- Algoritmo de classificação automática
+- Banco de dados simples
+- Motor de recomendações
+- Interface de chat amigável
+
+7. Requisitos Não Funcionais
+- Usabilidade: linguagem acessível e interface intuitiva
+- Performance: respostas rápidas no chat
+- Segurança: dados financeiros armazenados de forma segura
+- Escalabilidade: preparado para futuras integrações bancárias
+- Design Universal: experiência inclusiva e acessível para o máximo de usuários possíveis
+
+8. Fluxo do Usuário
+1. Usuário faz onboarding e define perfil inicial.
+2. Registra gastos via chat.
+3. Recebe classificação automática.
+4. Define metas e acompanha progresso.
+5. Visualiza relatórios e recebe dicas personalizadas.
+
+9. Validação Inicial
+- Testes com 5–10 usuários iniciantes.
+- Métricas de sucesso:
+  * Número de gastos registrados por semana
+  * Percentual de usuários que definem metas
+  * Feedback sobre clareza das dicas e relatórios
+- Iteração rápida conforme feedback dos usuários
+
+10. Riscos e Restrições
+- Dependência da interpretação correta de linguagem natural
+- Possível confusão na classificação automática
+- Limitação inicial sem integração bancária
+- Mitigação: começar com frases simples e categorias pré-definidas
+
+11. Tom Educativo e Acessível
+O aplicativo deve falar de finanças como se fosse um amigo explicando, sem termos técnicos complicados.
+Exemplos:
+- Em vez de “fluxo de caixa”, usar “dinheiro que entra e sai”.
+- Em vez de “planejamento orçamentário”, usar “meta de guardar dinheiro todo mês”.
+
+Interações com o Lovable:
+
+>crie um App de finanças pessoais com base no meu PRD
+>Tentei criar uma meta de guardar 500 reais por mês e meu chat não conseguiu entender 
+
+Aplicativo finalizado no Lovable
+https://id-preview--3b005962-3be7-4d0e-b07e-bc4c901cb679.lovable.app/onboarding
+
+# Funcionalidades do Aplicativo de Finanças Pessoais
+
+## Onboarding
+- Apresenta o app de forma clara e acessível.
+- Explica que o usuário terá um assistente financeiro para organizar suas finanças de maneira simples e prática.
+
+## Chat Financeiro
+- Registro de gastos em linguagem natural, sem formulários complexos.
+- O agente confirma e classifica automaticamente cada transação.
+
+## Metas Financeiras
+- Definição de objetivos de economia (ex.: guardar um valor mensal).
+- Acompanhamento do progresso por meio de indicadores visuais.
+
+## Relatórios
+- Gráficos simples (pizza e barras) mostrando:
+  - Taxa de economia (quanto do que se ganha está sendo guardado).
+  - Total de gastos no mês.
+  - Gastos por categoria (moradia, alimentação, transporte etc.).
+  - Evolução dos últimos 7 dias com entradas e saídas.
+  - Lista de últimas transações (salário, aluguel, pequenos recebimentos).
+
+## Dicas de Economia
+- Recomendações práticas e educativas, como:
+  - Regra 50/30/20 para dividir gastos.
+  - Construção de reserva de emergência.
+  - Evitar compras por impulso.
+  - Incentivo a anotar tudo para maior controle.
+
+## Design Universal
+- Interface pensada para ser inclusiva e acessível.
+- Linguagem simples, gráficos claros e navegação intuitiva.
+- Garantia de boa experiência para o máximo de usuários possíveis
+
+## Reflexão 
+
+### Oque funcionou bem?
+O PRD pronto no Copilot foi essencial.
+
+### O que não funcionou como o esperado?
+Achei que Lovable teria mais intenções na forma gratuita, Mas mesmo assim também ajudou bastante. 
+
+### O que aprendeu sobre conversar com IAS?
+Aprendi que muito fácil é basicamente como conversar com um amigo muito inteligente do WhatsApp,
+Porém é importante ser claro e objetivo para obter os melhores resultados.
